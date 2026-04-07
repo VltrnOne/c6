@@ -1,0 +1,34 @@
+# .c6.md — Project Instructions for C6
+
+# Place this file in your project root. C6 reads it on startup
+# to understand your project's conventions and preferences.
+
+## Project Overview
+<!-- Describe what this project does and its architecture -->
+
+## Build & Run
+<!-- How to install, build, and run the project -->
+# npm install
+# npm run dev
+
+## Testing
+<!-- How to run tests, what testing frameworks are used -->
+# npm test
+
+## Code Style
+<!-- Language conventions, formatting rules, naming patterns -->
+# - 2-space indent
+# - ESM imports
+# - TypeScript strict mode
+
+## Important Files
+<!-- Key files that C6 should know about -->
+# - src/index.ts — entry point
+# - src/config.ts — configuration
+# - prisma/schema.prisma — database schema
+
+## Rules
+<!-- Things C6 should always or never do -->
+# - Always run tests after making changes
+# - Never modify the migration files directly
+# - Use the existing error handling patterns

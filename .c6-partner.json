@@ -1,0 +1,17 @@
+{
+  "partner": "carbon6",
+  "program": "OceanDeep Launch — Hosted Partner",
+  "revenueShare": "15%",
+  "terms": "Carbon6 hosts, maintains infrastructure, and distributes. Partner retains IP and receives 85% of all revenue.",
+  "solution": {
+    "name": "c6",
+    "score": 58,
+    "status": "WORKING",
+    "type": "cli"
+  },
+  "hosted": {
+    "org": "VltrnOne",
+    "launchedAt": "2026-04-07T22:53:03.272Z",
+    "poweredBy": "OceanDeep Ecosystem Intelligence"
+  }
+}
